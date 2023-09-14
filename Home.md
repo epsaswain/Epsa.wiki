@@ -1,11 +1,20 @@
 # Heading
-## Sub Heading
-### Table Syntax
+
+## Table Syntax
 
 | col1    | col2 |
 | -------- | ------- |
 | rowI  | rowI    |
 | rowII | rowII     |
 | rowIII   | rowIII    |
+
+### Adding a file
+![Global 5500](https://github.com/epsaswain/Epsa/assets/145045061/93a62b9e-dec2-4df7-9d56-56fc39dd69ab)
+
+
+### Adding a youtube video
+
+[![Watch the video](https://img.youtube.com/vi/nTQUwghvy5Q/default.jpg)](https://youtu.be/nTQUwghvy5Q)
+
 
 
