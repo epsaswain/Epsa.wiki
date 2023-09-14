@@ -14,7 +14,8 @@
 
 ### Adding a youtube video
 
-[![Watch the video](https://img.youtube.com/vi/nTQUwghvy5Q/default.jpg)](https://youtu.be/nTQUwghvy5Q)
+[![Watch the video](https://img.youtube.com/vi/6ZwraDbVN4w&t/default.jpg)](https://youtu.be/6ZwraDbVN4w&t)
+
 
 
 
