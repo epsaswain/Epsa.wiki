@@ -1,10 +1,11 @@
 # Heading
 ## Sub Heading
-### Sub Sub Heading
+### Table Syntax
 
-**Table Syntax**
-| Month    | Savings |
+| col1    | col2 |
 | -------- | ------- |
-| January  | $250    |
-| February | $80     |
-| March    | $420    |
+| rowI  | rowI    |
+| rowII | rowII     |
+| rowIII   | rowIII    |
+
+
