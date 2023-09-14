@@ -11,6 +11,8 @@
 ### Adding a file (Sub Sub Heading)
 ![Global 5500](https://github.com/epsaswain/Epsa/assets/145045061/93a62b9e-dec2-4df7-9d56-56fc39dd69ab)
 
+[For video](### [Adding a youtube video](https://github.com/epsaswain/Epsa/wiki/Home/_edit#adding-a-youtube-video)).
+
 
 ### Adding a youtube video
 
